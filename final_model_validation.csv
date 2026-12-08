@@ -1,0 +1,6 @@
+Metric,CV fold scores,CV mean,CV std,Test set
+Accuracy,"[np.float64(0.7279), np.float64(0.7377), np.float64(0.7323), np.float64(0.7371), np.float64(0.7417)]",0.7353,0.0047,0.7359
+Precision,"[np.float64(0.7512), np.float64(0.7588), np.float64(0.7513), np.float64(0.7542), np.float64(0.7604)]",0.7552,0.0038,0.7565
+Recall,"[np.float64(0.6739), np.float64(0.6898), np.float64(0.6872), np.float64(0.6963), np.float64(0.6987)]",0.6892,0.0087,0.6884
+F1-score,"[np.float64(0.7105), np.float64(0.7227), np.float64(0.7178), np.float64(0.7241), np.float64(0.7283)]",0.7207,0.0061,0.7209
+ROC-AUC,"[np.float64(0.7919), np.float64(0.8035), np.float64(0.8), np.float64(0.8044), np.float64(0.8079)]",0.8015,0.0054,0.8004
